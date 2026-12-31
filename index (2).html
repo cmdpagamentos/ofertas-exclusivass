@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="Receba cupons, descontos e ofertas especiais no seu e-mail com Ofertas Exclusivas.">
+  <title>Ofertas Exclusivas | Cupons e descontos</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070b16;
+      --panel: #101a30;
+      --blue: #3478ff;
+      --cyan: #67d8ff;
+      --text: #f5f7ff;
+      --muted: #aab6ce;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 50% -15%, rgba(44,111,255,.32), transparent 48%),
+        radial-gradient(ellipse at 100% 55%, rgba(20,79,170,.15), transparent 38%),
+        var(--bg);
+    }
+    .wrap { width: min(100% - 32px, 980px); margin: 0 auto; }
+    header { display:flex; align-items:center; justify-content:space-between; padding:22px 0; }
+    .brand { display:flex; align-items:center; gap:11px; font-weight:850; letter-spacing:.02em; }
+    .mark {
+      width:38px; height:38px; border-radius:12px; display:grid; place-items:center;
+      background:linear-gradient(135deg,var(--blue),#1743b8); box-shadow:0 8px 28px #2465ff55;
+      font-size:19px;
+    }
+    .brand small { display:block; color:var(--muted); font-size:10px; letter-spacing:.18em; font-weight:700; }
+    .pill { border:1px solid #31518a; color:#b9d0ff; border-radius:99px; padding:8px 12px; font-size:12px; }
+    main { padding:48px 0 70px; }
+    .hero { text-align:center; max-width:760px; margin:0 auto 30px; }
+    .eyebrow {
+      display:inline-flex; gap:8px; align-items:center; color:#9dc3ff;
+      background:#14264a; border:1px solid #28477f; padding:8px 13px; border-radius:99px;
+      font-size:12px; font-weight:750; letter-spacing:.08em; text-transform:uppercase;
+    }
+    h1 { font-size:clamp(36px,7vw,66px); line-height:1.03; letter-spacing:-.045em; margin:22px 0 16px; }
+    h1 span { background:linear-gradient(90deg,#fff,#8ec8ff 55%,#4b8aff); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .sub { color:var(--muted); font-size:clamp(16px,2.5vw,19px); line-height:1.65; margin:0 auto; max-width:620px; }
+    .benefits { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; margin:25px 0 34px; }
+    .benefits span { color:#d9e5ff; background:#111c32; border:1px solid #243755; padding:10px 13px; border-radius:12px; font-size:13px; }
+    .card {
+      max-width:650px; margin:0 auto; padding:clamp(18px,4vw,30px);
+      background:linear-gradient(155deg,rgba(20,34,61,.98),rgba(12,19,35,.98));
+      border:1px solid #2b4169; border-radius:24px; box-shadow:0 25px 80px #0008;
+    }
+    .card h2 { margin:0 0 8px; font-size:22px; }
+    .card p { margin:0 0 18px; color:var(--muted); line-height:1.55; font-size:14px; }
+    /* Recorta o formulário hospedado pela Brevo para mostrar apenas o campo e o botão.
+       Como o formulário está em outro domínio, o CSS da página não pode editar seu conteúdo interno. */
+    .form-frame { background:transparent; border-radius:12px; overflow:hidden; height:225px; }
+    iframe {
+      display:block; width:100%; height:650px; min-height:650px;
+      border:0; background:#fff; transform:translateY(-255px);
+    }
+    .privacy { color:#9eabc2; font-size:12px; line-height:1.55; margin:12px 2px 0; }
+    @media (max-width:560px) {
+      .form-frame { height:225px; }
+      iframe { height:650px; min-height:650px; transform:translateY(-255px); }
+    }
+    footer { color:#7f8ca5; text-align:center; font-size:12px; padding:0 0 28px; }
+    @media (max-width:560px) {
+      header { padding:16px 0; } .pill { font-size:10px; }
+      main { padding-top:34px; } .benefits { gap:8px; }
+      .benefits span { font-size:12px; } .card { border-radius:18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><div class="mark">%</div><div>OFERTAS EXCLUSIVAS<small>CUPONS • DESCONTOS • OPORTUNIDADES</small></div></div>
+      <div class="pill">Ofertas no seu e-mail</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow">✦ Seu próximo desconto começa aqui</div>
+        <h1>Compre melhor.<br><span>Pague menos.</span></h1>
+        <p class="sub">Receba cupons, descontos e oportunidades especiais diretamente no seu e-mail. Sem precisar procurar ofertas o dia inteiro.</p>
+        <div class="benefits">
+          <span>🏷️ Cupons e promoções</span>
+          <span>⚡ Ofertas selecionadas</span>
+          <span>📩 Novidades por e-mail</span>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="signup-title">
+        <h2 id="signup-title">Entre para a lista de ofertas</h2>
+        <p>Cadastre seu e-mail no formulário abaixo para receber comunicações do Ofertas Exclusivas.</p>
+        <div class="form-frame">
+          <iframe src="https://e0ac3543.sibforms.com/serve/MUIFAGV1er7Cnzv4g0F4zbQ3FhcPlm70Y68cDOSIX7xI8uTanMWDwc3cTjzMJCnwy2bihJm3Tq53Xfbb1NeWSp41i1379n3GJi07gW00EwDMiIvt6-jKcLwPaJqvy-JPHzWXltJz2EJ4itO03WHgtZga9qCkonTrUK4qeqfZ9a4bsoo1scUebz4adjg1K3HwRtuYu8KnKU4BEotZUg==" title="Cadastro de e-mail — Ofertas Exclusivas" loading="lazy"></iframe>
+        </div>
+        <p class="privacy">Ao se cadastrar, você concorda em receber ofertas e comunicações por e-mail. Você pode cancelar a inscrição a qualquer momento pelo link disponível nas mensagens.</p>
+      </section>
+    </main>
+    <footer>© <span id="year">2026</span> Ofertas Exclusivas. Todos os direitos reservados.</footer>
+  </div>
+</body>
+</html>
